@@ -147,4 +147,4 @@ description: 从程序员薪资、企业用工、劳动力市场与集体议价�
 
 延伸阅读：Gary Becker, *Human Capital*（1964）；Alan Manning, *Monopsony in Motion*（2003）；George Akerlof 与 Janet Yellen 编，*Efficiency Wage Models of the Labor Market*（1986）；马克思《资本论》第一卷中劳动力买卖与工资相关章节。以上是理论阅读线索，不是对原文的引用；本课数值及图表均为原创教学假设。
 
-[上一课：产权](./wealth-03) · [返回课程目录](./index)
+[上一课：产权](./wealth-03) · [下一课：利润与剩余价值](./wealth-05) · [返回课程目录](./index)
