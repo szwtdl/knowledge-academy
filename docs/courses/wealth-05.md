@@ -154,4 +154,4 @@ description: 通过软件外包、SaaS、资本投入与劳动过程案例，区
 
 延伸阅读：OpenStax《Principles of Economics 2e》[7.1 Explicit and Implicit Costs, and Accounting and Economic Profit](https://openstax.org/books/principles-economics-2e/pages/7-1-explicit-and-implicit-costs-and-accounting-and-economic-profit)（显性与隐含成本）；马克思《资本论》第一卷[第九章：剩余价值率（英文版）](https://www.marxists-malta.org/archive/marx/works/1867-c1/ch09.htm)，以及第三卷关于剩余价值转化为利润的讨论。上述链接为概念阅读线索，未转载原文或第三方图片。
 
-[上一课：工资与议价](./wealth-04) · [返回课程目录](./index)
+[上一课：工资与议价](./wealth-04) · [下一课：分配与公平](./wealth-06) · [返回课程目录](./index)
