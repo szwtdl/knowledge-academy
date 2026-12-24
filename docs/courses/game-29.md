@@ -165,4 +165,4 @@ V(D)=T+δP/(1−δ)
 
 延伸阅读：[Aviad Heifetz, Game Theory, Part VII: Repeated games（Cambridge University Press, 2012）](https://www.cambridge.org/core/books/abs/game-theory/repeated-games/BEAD264F89EBBBB026020211F95E343F)；[Stanford Encyclopedia of Philosophy: Prisoner's Dilemma](https://plato.stanford.edu/entries/prisoner-dilemma/)。本课数值、案例与图表均为独立教学构造。
 
-[上一课：综合考核](./game-28) · [第四体系目录](./4) · [全部课程](./index)
+[上一课：综合考核](./game-28) · [下一课：合作](./game-30) · [第四体系目录](./4) · [全部课程](./index)
