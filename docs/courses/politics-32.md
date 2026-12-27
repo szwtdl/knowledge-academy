@@ -158,6 +158,6 @@ V=160000(1−p)+40000p−100000=60000−120000p。
 
 延伸阅读（仅链接与原创转述，不转载图文）：[Stanford Encyclopedia of Philosophy: Political Legitimacy](https://plato.stanford.edu/entries/legitimacy/)；[Authority](https://plato.stanford.edu/entries/authority/)；[World Bank: World Development Report 2017 — Governance and the Law](https://www.worldbank.org/en/publication/wdr2017)。
 
-下一课：公共品——为什么市场能够生产大量商品，却可能不足以提供某些公共服务？第35课按计划安排第五阶段综合考核。
+下一课：[公共品——为什么市场能够生产大量商品，却可能不足以提供某些公共服务？](./politics-33)第35课按计划安排第五阶段综合考核。
 
 [上一课：集体行动](./game-31) · [第五体系目录](./5) · [全部课程](./index)
