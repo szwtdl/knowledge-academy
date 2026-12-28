@@ -159,6 +159,6 @@ description: 从非竞争性与难排他性识别公共品，计算社会边际�
 
 延伸阅读（仅链接与原创转述，不转载图文）：[OpenStax: Principles of Microeconomics 3e, 13.3 Public Goods](https://openstax.org/books/principles-microeconomics-3e/pages/13-3-public-goods)；[Stanford Encyclopedia of Philosophy: Public Goods](https://plato.stanford.edu/entries/public-goods/)；[IMF: What Are Global Public Goods?](https://www.imf.org/en/publications/fandd/issues/2021/12/global-public-goods-chin-basics)。
 
-下一课：税收——为什么国家需要税收，税收的真正负担又由谁承担？第35课为第五阶段综合考核。
+下一课：[税收——为什么国家需要税收，税收的真正负担又由谁承担？](./politics-34)第35课为第五阶段综合考核。
 
 [上一课：国家与合法性](./politics-32) · [第五体系目录](./5) · [全部课程](./index)
