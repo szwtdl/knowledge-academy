@@ -189,6 +189,6 @@ A 的社会净收益为90000−60000−6000−4000=20000元；B 为18000元。�
 
 延伸阅读（原创转述，仅链接，不转载图文）：[OpenStax：Elasticity and Pricing](https://openstax.org/books/principles-microeconomics-3e/pages/5-3-elasticity-and-pricing)；[OECD：International VAT/GST Guidelines](https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0430)；[财政部：中华人民共和国增值税法](https://szs.mof.gov.cn/zhengcefabu/202412/t20241225_3950494.htm)；[国家税务总局：中华人民共和国增值税法实施条例](https://fgk.chinatax.gov.cn/zcfgk/c100010/c5246349/content.html)。
 
-下一课：第五阶段综合考核——重复博弈、合作、集体行动、国家与合法性、公共品及税收。
+下一课：[第五阶段综合考核——重复博弈、合作、集体行动、国家与合法性、公共品及税收](./politics-35)。
 
 [上一课：公共品](./politics-33) · [第五体系目录](./5) · [全部课程](./index)
