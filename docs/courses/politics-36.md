@@ -161,6 +161,6 @@ A 对 B：甲、丙支持 A，A 以2:1获胜；B 对 C：甲、乙支持 B，B �
 
 延伸阅读（原创转述，仅链接，不转载图文）：[美国国家人文基金会：James M. Buchanan](https://www.neh.gov/about/awards/national-humanities-medals/james-m-buchanan)；[OpenStax：Flaws in the Democratic System of Government](https://openstax.org/books/principles-economics-2e/pages/18-3-flaws-in-the-democratic-system-of-government)；[Cambridge University Press：Public Choice III — Rent seeking](https://www.cambridge.org/core/books/abs/public-choice-iii/rent-seeking/2CC3FD62FA4638A23CD0367487FEDF3F)。
 
-下一知识点：阶层——为什么经济资源、职业机会与社会地位会形成相对稳定的分层？
+下一知识点：[阶层——为什么经济资源、职业机会与社会地位会形成相对稳定的分层？](./politics-37)
 
 [上一课：第五阶段综合考核](./politics-35) · [第五体系目录](./5) · [全部课程](./index)
